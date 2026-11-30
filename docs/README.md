@@ -43,7 +43,7 @@ HTML5 | CSS3 | JavaScript | JSON | Fetch API | DOM | sessionStorage | jQuery | B
 
 - **GitHub Repo:** [Sew Organized Repository](https://github.com/annamcferrin/sew-organized)
 - **GitHub Pages:** [GitHub Pages](https://annamcferrin.github.io/sew-organized/)
-- **GCP Deployment:** [Sew Organized](https://anna.barrycumbie.com/sew-organized/)
+- **GCP Deployment:** [Sew Organized](https://anna.barrycumbie.com/)
 - **GCP External IP:** 34.134.193.64
 - **SSH Verification:** [SSH Verification Issue #2](https://github.com/annamcferrin/sew-organized/issues/2)
 
